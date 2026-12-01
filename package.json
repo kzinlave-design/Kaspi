@@ -1,0 +1,19 @@
+{
+  "name": "kaspi-kz",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Мобильный финансовый интерфейс Kaspi.kz с переводами, платежами, картами, QR, документами и историей операций",
+  "main": "index.html",
+  "window": {
+    "title": "Kaspi.kz",
+    "width": 420,
+    "height": 880,
+    "min_width": 360,
+    "min_height": 640,
+    "resizable": true,
+    "frame": true,
+    "position": "center",
+    "backgroundColor": "#121212"
+  },
+  "chromium-args": "--enable-media-stream --use-fake-ui-for-media-stream --allow-file-access-from-files"
+}
